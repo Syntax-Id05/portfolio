@@ -10,41 +10,35 @@ function Home2() {
         <Row>
           <Col md={8} className="home-about-description">
             <h1 style={{ fontSize: "2.6em" }}>
-              LET ME <span className="purple"> INTRODUCE </span> MYSELF
+              ABOUT <span className="purple"> SYNTAXCODE.ID </span>
             </h1>
             <p className="home-about-body">
-              I’m a Software Engineer who loves transforming ideas into
-              reliable, scalable products. Over time, I’ve explored several
-              technologies and found my passion in building high-performance
-              systems and intuitive user experiences.
+              Syntaxcode.id is a technology-driven company focused on building
+              smart, scalable, and impactful digital products. We are dedicated
+              to helping businesses grow through modern, reliable, and
+              innovation-centered solutions.
               <br />
               <br />
-              I’m proficient in
+              Our expertise spans across{" "}
               <i>
                 <b className="purple">
-                  {" "}
-                  JavaScript, C++, Rust, Node.js, and Java{" "}
+                  Web Development, Android Development, Machine Learning,
+                  Artificial Intelligence,{" "}
                 </b>
               </i>
-              — and I enjoy working across both backend and frontend stacks.
+              and sharing knowledge with the tech community through{" "}
+              <b className="purple">technical blogging</b>.
               <br />
               <br />
-              My key areas of interest include developing
-              <i>
-                <b className="purple">
-                  {" "}
-                  Web Applications, Blockchain Solutions,{" "}
-                </b>
-              </i>
-              and exploring new ways to bridge on-chain and off-chain systems.
+              We strive to turn ideas into real-world solutions by combining
+              clean engineering, thoughtful design, and future-ready
+              technologies. Whether building digital platforms, smart systems,
+              or intelligent automation tools, we ensure every project reflects
+              precision, performance, and meaningful impact.
               <br />
               <br />
-              Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
-              <i>
-                <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
-              </i>
+              At Syntaxcode.id, we believe technology should be crafted with
+              passion, built with accuracy, and designed to make a difference.
             </p>
           </Col>
           <Col md={4} className="myAvtar">
@@ -57,4 +51,5 @@ function Home2() {
     </Container>
   );
 }
+
 export default Home2;
